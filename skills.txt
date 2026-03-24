@@ -1,0 +1,22 @@
+python
+java
+c++
+html
+css
+javascript
+react
+nodejs
+mysql
+mongodb
+flask
+django
+machine learning
+data science
+deep learning
+nlp
+computer vision
+sql
+git
+linux
+docker
+aws

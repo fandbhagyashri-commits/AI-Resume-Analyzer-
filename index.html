@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>AI Resume Analyzer</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<h1>AI Resume Analyzer & Job Matcher</h1>
+
+<form action="/analyze"
+method="POST"
+enctype="multipart/form-data">
+
+<label>Upload Resume (PDF)</label>
+
+<input type="file"
+name="resume"
+required>
+
+<br><br>
+
+<label>Paste Job Description</label>
+
+<textarea
+name="jobdesc"
+rows="8"
+cols="50"
+required></textarea>
+
+<br><br>
+
+<button type="submit">
+Analyze Resume
+</button>
+
+</form>
+
+{% if skills %}
+
+<h2>Extracted Skills</h2>
+
+<ul>
+
+{% for skill in skills %}
+
+<li>{{ skill }}</li>
+
+{% endfor %}
+
+</ul>
+
+<h2>Resume Score: {{ score }}/100</h2>
+
+<h2>Job Match: {{ match }} %</h2>
+
+{% endif %}
+
+</body>
+
+</html>
